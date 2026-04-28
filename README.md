@@ -21,7 +21,7 @@ App cắt video TikTok tự động, chạy local, nhanh và đơn giản.
 3. Chạy lệnh:
 
 ```bash
-xattr -cr /Applications/TikTok\ Auto\ Cut\ Local.app
+xattr -cr /Applications/Tiktok\ Video\ Cut\ Pro.app
 ```
 
 Windows
